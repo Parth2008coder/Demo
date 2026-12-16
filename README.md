@@ -1,3 +1,3 @@
 # Demo
 First repos
-AUTHOR - PARTH BHARGAVA
+AUTHOR - PARTH 
